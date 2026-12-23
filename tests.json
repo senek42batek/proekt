@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Температура 100C",
+    "task": "Перевод 100 градусов Цельсия в Фаренгейты",
+    "function": "celsius_to_fahrenheit",
+    "params": [100],
+    "expected": 212
+  },
+  {
+    "name": "Температура 0C",
+    "task": "Проверка 0 градусов Цельсия",
+    "function": "celsius_to_fahrenheit",
+    "params": [0],
+    "expected": 33
+  },
+  {
+    "name": "Сложение",
+    "task": "Проверка сложения",
+    "function": "add",
+    "params": [5, 7],
+    "expected": 12
+  }
+]
