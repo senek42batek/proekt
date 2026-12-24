@@ -19,5 +19,12 @@
     "function": "add",
     "params": [5, 7],
     "expected": 12
+  },
+  {
+    "name": "Отрицательная температура",
+    "task": "Проверка -40 градусов Цельсия",
+    "function": "celsius_to_fahrenheit",
+    "params": [-40],
+    "expected": -40
   }
 ]
